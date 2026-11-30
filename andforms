@@ -1,0 +1,25 @@
+ 1 ) 
+ 
+ To the Dynadot Abuse Team,
+
+I am reporting a phishing domain registered through Dynadot that is actively impersonating the official government portal of the Republic of Uzbekistan (gov.uz).
+
+Domain: verify-seed.info
+Malicious subdomain/URL: https://govvip.verify-seed.info/
+Registered: 2026-05-04
+
+This site is being promoted via social media (Telegram/Facebook posts styled as news from a legitimate outlet) advertising a fake "35,000,000 uzs social support payment" scheme, directing victims to apply for a nonexistent government compensation program and submit telephone number to harvest credentials.
+Evidence:
+- VirusTotal flags this URL as phishing (2 vendors as of this report)
+- urlscan.io scan shows the page mimics an official government portal and leads to themalicious website where it asks for the personal credentials of the user. 
+- Screenshot of the promotional post impersonating Kun.uz/government news attached
+
+This domain is being used for fraud/identity theft targeting citizens of Uzbekistan. I request that Dynadot suspend this domain per your Acceptable Use Policy.
+
+Evidence links:
+- VirusTotal:  https://share.google/WYWPYcAbI85LSAWNX 
+- urlscan.io:  https://share.google/ujHlRzZ7230KeXtNV 
+
+Thank you for your attention to this. 
+
+2) then i had t report the form for cloudflare and dynadot at the same time, cause th emalicious webiste ha sbeen proxied by the cloudflare.
