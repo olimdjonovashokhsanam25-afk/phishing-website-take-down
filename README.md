@@ -8,7 +8,7 @@ How it was found
 The site was being promoted via a Telegram/Facebook post styled as legitimate news (using Kun.uz branding), advertising a fake "up to 35,000,000 so'm social support payment" program, with a shortened link (share.google/...) pointing to the actual phishing domain.
 
 Verification
-VirusTotal: URL flagged as phishing by 2 security vendors    <img width="1768" height="658" alt="image" src="https://github.com/user-attachments/assets/d6c423e8-2a99-4c20-b4ce-faf2f45a1e5f" />
+VirusTotal: URL flagged as phishing by 2 security vendors    <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/d6c423e8-2a99-4c20-b4ce-faf2f45a1e5f" />
 
 urlscan.io: scan confirmed the page mimics an official government portal and leads to a form that collects phone numbers and personal details  <img width="1221" height="908" alt="image" src="https://github.com/user-attachments/assets/aa47ab89-db27-40f0-a1d1-135f68da2cb1" />
 
@@ -18,7 +18,7 @@ Checked where the domain was actually hosted and registered, since the site itse
 Resolve-DnsName -Name govvip.verify-seed.info -Type A -Server 8.8.8.8 -DnsOnly
 Result: resolved to 172.67.196.19 and 104.21.82.55 — both Cloudflare IP ranges, meaning the domain is proxied through Cloudflare. urlscan.io's scan pointed to the underlying deployment being hosted on Vercel (mygov29.vercel.app).
 
-WHOIS lookup on the domain confirmed: <img width="587" height="717" alt="image" src="https://github.com/user-attachments/assets/12fe0f3a-e843-4223-b5d9-5bd78be6d7f8" />
+WHOIS lookup on the domain confirmed: <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/12fe0f3a-e843-4223-b5d9-5bd78be6d7f8" />
 whois shows that the domain is bought recently which is the next big flag of the websit ebeing malicious.
 
 Domain: verify-seed.info
